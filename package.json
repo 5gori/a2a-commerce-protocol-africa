@@ -1,0 +1,10 @@
+{
+  "name": "a2a-commerce-protocol-africa",
+  "version": "1.0.0",
+  "description": "The Visa for AI Agents in Africa - Machine Payable APIs & Escrow",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Static + serverless ready'"
+  },
+  "dependencies": {}
+}
